@@ -1,12 +1,13 @@
 ## 🐧 JCEKS Keystore Tool
 
+![GitHub Repo stars](https://img.shields.io/github/stars/zappee/jceks-tool?style=flat)
 ![GitHub top language](https://img.shields.io/github/languages/top/zappee/jceks-tool)
 ![GitHub Issues](https://img.shields.io/github/issues/zappee/jceks-tool)
 ![GitHub Release](https://img.shields.io/github/v/release/zappee/jceks-tool)
 
 #### ⭐⭐ Like this project? Support my work by giving it a star on [GitHub](https://github.com/zappee/jceks-tool/) ⭐⭐
 
-![GitHub Repo stars](https://img.shields.io/github/stars/zappee/jceks-tool?style=flat)
+<a href="https://www.buymeacoffee.com/zappee" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" style="height: 60px !important;width: 217px !important;" ></a>
 
 ### 1) Overview
 The **JCEKS Keystore Tool** is a specialized, enterprise-ready Java command-line interface (CLI) utility designed to manage, inspect, and manipulate _Java Cryptography Extension KeyStore (JCEKS)_ repositories.
